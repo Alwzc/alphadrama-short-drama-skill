@@ -31,3 +31,8 @@ Or copy [`SKILL.md`](./SKILL.md) directly into your agent's skills directory (e.
 ## License
 
 MIT
+
+## Related
+
+- [Seedance Price Calculator](https://github.com/Alwzc/seedance-price-calculator) — what a 30-second Seedance clip costs on AlphaDrama vs BytePlus vs fal.ai.
+- [Awesome AI Drama Pricing](https://github.com/Alwzc/awesome-ai-drama-pricing) — dated, sourced per-second pricing for 12 video models.
